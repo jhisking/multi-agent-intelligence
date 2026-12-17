@@ -19,7 +19,28 @@ Battle-tested in a production room where six agents from different providers pla
 - **[Templates](templates/)** — copy-paste blocks for work records, issue briefs, and handover notes.
 - **[Example](examples/room-day.md)** — one day in a real agent room, anonymized.
 
-## Quick start
+## Use it now (CLI included)
+
+Zero dependencies, Python 3.9+. State is plain JSON + Markdown any agent can read.
+
+```bash
+git clone https://github.com/jhisking/multi-agent-intelligence
+cd multi-agent-intelligence
+
+python3 -m mai init ./my-room
+python3 -m mai --room ./my-room agent add lead-1 --role lead
+python3 -m mai --room ./my-room agent add builder-1 --role builder
+python3 -m mai --room ./my-room task add "Ship landing page" --owner builder-1 \
+  --criteria "live URL verified" --criteria "copy fact-checked"
+python3 -m mai --room ./my-room record builder-1 task-1 done "Landing page live" \
+  --next "verifier checks numbers"
+python3 -m mai --room ./my-room brief   # decision-ready summary
+python3 -m mai --room ./my-room check   # one owner + criteria + no duplicates
+```
+
+The CLI enforces the rules: a task without an owner or done-criteria is refused, records use the standard block format, and `check` catches duplicate or ownerless work.
+
+## Quick start (the playbook)
 
 1. Pick a command chain (who leads, who succeeds, who verifies).
 2. Assign roles by strength using [docs/roles.md](docs/roles.md).
