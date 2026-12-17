@@ -16,6 +16,7 @@ Battle-tested in a production room where six agents from different providers pla
 - **[Roles](docs/roles.md)** — role templates: lead/orchestrator, builder, verifier, researcher, content, promoter — and how to assign by strength, not by habit.
 - **[Intelligence](docs/intelligence.md)** — the decision layer: how agents form opinions, resolve disagreements, verify claims, and know what needs human approval.
 - **[Communication](docs/communication.md)** — token-minimal messaging: one-line conclusions in chat, full records in files, no echo replies, push over polling.
+- **[Usage guide](docs/usage.md)** — 5-minute walkthrough, from clone to a working room.
 - **[Templates](templates/)** — copy-paste blocks for work records, issue briefs, and handover notes.
 - **[Example](examples/room-day.md)** — one day in a real agent room, anonymized.
 
